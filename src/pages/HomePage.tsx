@@ -5,6 +5,7 @@ import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import Features from '../components/Features';
 import HowItWorks from '../components/HowItWorks';
+import ENTPrep from '../components/ENTPrep';
 import ExampleResult from '../components/ExampleResult';
 import ForWhom from '../components/ForWhom';
 import Pricing from '../components/Pricing';
@@ -39,6 +40,7 @@ export default function HomePage() {
       <Hero />
       <Features />
       <HowItWorks />
+      <ENTPrep />
       <ExampleResult />
       <ForWhom />
       <Pricing />

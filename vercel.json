@@ -24,6 +24,8 @@
     }
   ],
   "env": {
-    "DIFY_API_KEY": "@dify-api-key"
+    "DIFY_API_KEY": "app-DF7X5zSBXDbrGcMNHG6NPtpa",
+    "VITE_SUPABASE_URL": "https://ulbvtyxdmqiujicnmizo.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "sb_publishable_mBEkGl1wH64zJe39YjURrQ_sZib6xQp"
   }
 }
