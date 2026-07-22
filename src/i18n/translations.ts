@@ -220,6 +220,16 @@ const translations = {
   'auth.title': { ru: 'Вход в аккаунт', kz: 'Аккаунтқа кіру' },
   'auth.subtitle': { ru: 'Войдите через Google, чтобы генерировать уроки и сохранять историю', kz: 'Сабақтарды генерациялау және тарихты сақтау үшін Google арқылы кіріңіз' },
   'auth.google_btn': { ru: 'Войти через Google', kz: 'Google арқылы кіру' },
+  'auth.logout': { ru: 'Выйти', kz: 'Шығу' },
+
+  // History
+  'history.title': { ru: 'История уроков', kz: 'Сабақтар тарихы' },
+  'history.empty': { ru: 'Пока нет сохранённых уроков', kz: 'Сақталған сабақтар әзірге жоқ' },
+  'history.open': { ru: 'Открыть', kz: 'Ашу' },
+  'history.delete': { ru: 'Удалить', kz: 'Жою' },
+  'history.saved': { ru: 'Урок сохранён!', kz: 'Сабақ сақталды!' },
+  'history.tab_generator': { ru: 'Генератор', kz: 'Генератор' },
+  'history.tab_history': { ru: 'История', kz: 'Тарих' },
 } as const;
 
 export type TranslationKey = keyof typeof translations;
