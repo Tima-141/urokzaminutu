@@ -33,8 +33,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const { data: sub } = supabase.auth.onAuthStateChange((_event, session) => {
       if (session?.user) {
         setUser(formatUser(session));
+        setLoading(false);
       } else {
         setUser(null);
+        setLoading(false);
       }
     });
 
@@ -52,10 +54,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   };
 
   const signInWithGoogle = async () => {
+    // Редирект на корень сайта — HashRouter сам обработает
+    const redirectUrl = window.location.origin + window.location.pathname;
+    
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'google',
       options: {
-        redirectTo: typeof window !== 'undefined' ? window.location.origin + '/generator' : undefined,
+        redirectTo: redirectUrl,
       },
     });
     if (error) throw error;
